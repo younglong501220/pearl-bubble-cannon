@@ -1,0 +1,6 @@
+{
+  "name": "經典泡泡龍 - Puzzle Bobble",
+  "description": "經典泡泡龍（Puzzle Bobble / Bust-A-Move）射擊消除遊戲，具備六角蜂巢網格、動態反彈瞄準線、同色消除、懸空掉落與立體球體視覺及音效。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
