@@ -26,7 +26,7 @@ export const RulesModal: React.FC<RulesModalProps> = ({ isOpen, onClose }) => {
           </div>
           <div>
             <h2 className="text-xl font-bold text-white">遊戲玩法與特色說明</h2>
-            <p className="text-xs text-slate-400">經典泡泡龍（Puzzle Bobble）規則指引</p>
+            <p className="text-xs text-slate-400">彩珠泡泡砲規則指引</p>
           </div>
         </div>
 

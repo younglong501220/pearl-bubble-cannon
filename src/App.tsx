@@ -9,7 +9,7 @@ import { GameStats } from './types';
 export default function App() {
   const [stats, setStats] = useState<GameStats>({
     score: 0,
-    highScore: parseInt(localStorage.getItem('puzzle_bobble_high_score') || '0', 10),
+    highScore: parseInt((localStorage.getItem('pearl_cannon_high_score') ?? localStorage.getItem('puzzle_bobble_high_score') ?? '0'), 10),
     poppedCount: 0,
     droppedCount: 0,
     shotsCount: 0,
@@ -38,7 +38,7 @@ export default function App() {
     setStats((prev) => {
       const updatedHighScore = Math.max(prev.highScore, newStats.score);
       if (updatedHighScore > prev.highScore) {
-        localStorage.setItem('puzzle_bobble_high_score', updatedHighScore.toString());
+        localStorage.setItem('pearl_cannon_high_score', updatedHighScore.toString());
       }
       return {
         ...newStats,

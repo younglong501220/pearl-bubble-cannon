@@ -3,7 +3,7 @@ export const STANDALONE_HTML_CONTENT = `<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>經典泡泡龍 - Puzzle Bobble</title>
+  <title>彩珠泡泡砲 Pearl Bubble Cannon</title>
   <style>
     * {
       box-sizing: border-box;
@@ -297,7 +297,7 @@ let particles = [];
 let fallingBubbles = [];
 let floatingTexts = [];
 let score = 0;
-let bestScore = parseInt(localStorage.getItem('puzzle_bobble_best') || '0', 10);
+let bestScore = parseInt((localStorage.getItem('pearl_cannon_best') ?? localStorage.getItem('puzzle_bobble_best')) || '0', 10);
 bestScoreEl.innerText = bestScore;
 
 let isGameOver = false;
@@ -574,7 +574,7 @@ function updateScoreUI() {
   if (score > bestScore) {
     bestScore = score;
     bestScoreEl.innerText = bestScore;
-    localStorage.setItem('puzzle_bobble_best', bestScore.toString());
+    localStorage.setItem('pearl_cannon_best', bestScore.toString());
   }
 }
 

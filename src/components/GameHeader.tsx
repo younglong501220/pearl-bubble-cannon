@@ -40,12 +40,12 @@ export const GameHeader: React.FC<GameHeaderProps> = ({
           </div>
           <div>
             <h1 className="text-lg font-black tracking-wider text-white leading-tight flex items-center gap-1.5">
-              經典泡泡龍
+              彩珠泡泡砲
               <span className="text-[10px] font-bold uppercase tracking-widest text-blue-400 bg-blue-500/15 border border-blue-500/30 px-1.5 py-0.5 rounded-md">
-                BOBBLE
+                PEARL
               </span>
             </h1>
-            <p className="text-[11px] text-slate-400">Puzzle Bobble / Bust-A-Move</p>
+            <p className="text-[11px] text-slate-400">Pearl Bubble Cannon</p>
           </div>
         </div>
 

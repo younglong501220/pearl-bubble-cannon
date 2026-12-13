@@ -900,7 +900,7 @@ export const BubbleShooterGame: React.FC<BubbleShooterGameProps> = ({
   const resetGame = useCallback(() => {
     statsRef.current = {
       score: 0,
-      highScore: parseInt(localStorage.getItem('puzzle_bobble_high_score') || '0', 10),
+      highScore: parseInt((localStorage.getItem('pearl_cannon_high_score') ?? localStorage.getItem('puzzle_bobble_high_score') ?? '0'), 10),
       poppedCount: 0,
       droppedCount: 0,
       shotsCount: 0,
@@ -945,7 +945,7 @@ export const BubbleShooterGame: React.FC<BubbleShooterGameProps> = ({
   // Start game on mount
   useEffect(() => {
     const savedHighScore = parseInt(
-      localStorage.getItem('puzzle_bobble_high_score') || '0',
+      (localStorage.getItem('pearl_cannon_high_score') ?? localStorage.getItem('puzzle_bobble_high_score') ?? '0'),
       10
     );
     statsRef.current.highScore = savedHighScore;
